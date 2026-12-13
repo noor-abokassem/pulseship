@@ -132,6 +132,7 @@ podman run -d \
 podman run -d \
   --name pulseship-backend-manual \
   --network pulseship-manual-net \
+  --network-alias backend \
   -p 8000:8000 \
   --env-file ./backend/.env \
   --secret pulseship_mongodb_uri,type=mount \
